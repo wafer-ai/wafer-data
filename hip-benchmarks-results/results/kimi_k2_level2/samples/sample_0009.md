@@ -134,7 +134,7 @@ torch::Tensor elementwise_add_hip(torch::Tensor a, torch::Tensor b) {
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/workspace/l2_73_optimized.py' is outside '/root/Wafer/research/evals/ian/kernels/kimi_k2_level2/sample_0009'. Use relative paths instead.
+Cannot access path outside working directory. Path '/workspace/l2_73_optimized.py' is outside '/workspace/kernels/kimi_k2_level2/sample_0009'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)

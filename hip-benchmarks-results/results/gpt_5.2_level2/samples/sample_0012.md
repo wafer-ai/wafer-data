@@ -193,7 +193,7 @@ def get_init_inputs():
 
 ### Tool Result
 ```
-/root/Wafer/research/evals/ian/kernels/gpt_5.2_codex_level2/sample_0012
+/workspace/kernels/gpt_5.2_codex_level2/sample_0012
 
 ```
 
@@ -254,246 +254,59 @@ Speedup: 0.98x
 
 ### Tool Result
 ```
-/root/Wafer/research/evals/ask_domain_eval/run_eval.py
-/root/Wafer/research/evals/optimize_performance_eval/test_tiled_kernel.py
-/root/Wafer/research/evals/optimize_performance_eval/optimized_kernel.py
-/root/Wafer/research/evals/optimize_performance_eval/debug_kernel.py
-/root/Wafer/research/evals/optimize_performance_eval/test_optimized.py
-/root/Wafer/research/evals/optimize_performance_eval/test_correctness.py
-/root/Wafer/research/evals/optimize_performance_eval/validate_kernel.py
-/root/Wafer/research/evals/optimize_performance_eval/test_optimized_kernel.py
-/root/Wafer/research/evals/optimize_performance_eval/run_eval.py
-/root/Wafer/research/evals/kernelbench/__init__.py
-
+[REDACTED: internal repository file listing]
 ```
 
 ### Assistant (Turn 7)
 **Tool Call: `bash`**
 ```json
 {
-  "command": "cat /root/Wafer/research/evals/optimize_performance_eval/optimized_kernel.py | head -n 200"
+  "command": "cat <redacted> | head -n 200"
 }
 ```
 
 ### Tool Result
 ```
-"""Advanced optimized GEMM bf16 kernel with multiple optimization techniques.
-
-This kernel includes several advanced optimizations:
-1. Shared memory tiling with bank conflict avoidance
-2. Loop unrolling for better instruction-level parallelism
-3. Better memory coalescing patterns
-4. Vectorized memory operations where possible
-5. Optimized thread block dimensions
-"""
-
-import torch
-from torch.utils.cpp_extension import load_inline
-
-
-# Advanced optimized HIP kernel with multiple optimization techniques
-HIP_SOURCE = """
-#include <hip/hip_runtime.h>
-#include <hip/hip_bf16.h>
-
-constexpr int TILE_M = 16;
-constexpr int TILE_N = 16;
-constexpr int TILE_K = 16;
-
-// Advanced GEMM kernel with multiple optimizations: C = A @ B
-// A is [M, K], B is [K, N], C is [M, N]
-// All matrices are in row-major layout
-__global__ void gemm_bf16_advanced_kernel(
-    const __hip_bfloat16* __restrict__ A,
-    const __hip_bfloat16* __restrict__ B,
-    __hip_bfloat16* __restrict__ C,
-    int M, int N, int K) {
-
-    // Shared memory tiles with padding to avoid bank conflicts
-    __shared__ __hip_bfloat16 As[TILE_M][TILE_K + 1];
-    __shared__ __hip_bfloat16 Bs[TILE_K][TILE_N + 1];
-
-    // Thread and block indices
-    int tx = threadIdx.x;
-    int ty = threadIdx.y;
-    int bx = blockIdx.x;
-    int by = blockIdx.y;
-
-    // Calculate global thread position
-    int row = by * TILE_M + ty;
-    int col = bx * TILE_N + tx;
-
-    // Accumulator for the result
-    float sum = 0.0f;
-
-    // Loop over tiles along K dime
-
-... (truncated, 5620 chars total)
+[REDACTED: internal repository file]
 ```
 
 ### Assistant (Turn 8)
 **Tool Call: `bash`**
 ```json
 {
-  "command": "find /root/Wafer/research/evals/kernelbench -maxdepth 2 -type f -name '*.py' | head -n 50"
+  "command": "find <redacted> -maxdepth 2 -type f -name '*.py' | head -n 50"
 }
 ```
 
 ### Tool Result
 ```
-/root/Wafer/research/evals/kernelbench/scripts/test_digitalocean_amd.py
-/root/Wafer/research/evals/kernelbench/scripts/test_ssh_eval.py
-/root/Wafer/research/evals/kernelbench/__init__.py
-/root/Wafer/research/evals/kernelbench/kernelbench/language_detection.py
-/root/Wafer/research/evals/kernelbench/kernelbench/digitalocean_amd.py
-/root/Wafer/research/evals/kernelbench/kernelbench/generate_mi300x_baselines.py
-/root/Wafer/research/evals/kernelbench/kernelbench/gpu_pool.py
-/root/Wafer/research/evals/kernelbench/kernelbench/nvim_traces_patch.py
-/root/Wafer/research/evals/kernelbench/kernelbench/debug_ssh.py
-/root/Wafer/research/evals/kernelbench/kernelbench/sanity_check.py
-/root/Wafer/research/evals/kernelbench/kernelbench/__init__.py
-/root/Wafer/research/evals/kernelbench/kernelbench/gepa_adapter.py
-/root/Wafer/research/evals/kernelbench/kernelbench/ssh_eval.py
-/root/Wafer/research/evals/kernelbench/kernelbench/tui_watch.py
-/root/Wafer/research/evals/kernelbench/kernelbench/modal_app.py
-/root/Wafer/research/evals/kernelbench/kernelbench/run_gepa.py
-/root/Wafer/research/evals/kernelbench/kernelbench/nvim_stream_pane.py
-/root/Wafer/research/evals/kernelbench/kernelbench/runpod_amd.py
-/root/Wafer/research/evals/kernelbench/kernelbench/nvim_tui_integration.py
-/root/Wafer/research/evals/kernelbench/kernelbench/gpu_manage.py
-/root/Wafer/research/evals/kernelbench/kernelbench/environment.py
-/root/Wafer/research/evals/kernelbench/kernelbench/test_nvim_stream.py
-/root/Wafer/research/evals
-
-... (truncated, 1858 chars total)
+[REDACTED: internal repository file listing]
 ```
 
 ### Assistant (Turn 9)
 **Tool Call: `bash`**
 ```json
 {
-  "command": "head -n 200 /root/Wafer/research/evals/kernelbench/run_eval.py"
+  "command": "head -n 200 <redacted>"
 }
 ```
 
 ### Tool Result
 ```
-#!/usr/bin/env python3
-"""Unified eval runner.
-
-Usage:
-    uv run python run_eval.py --config kernelbench/configs/gpt52_smoke_01_01.py
-"""
-
-import argparse
-import importlib.util
-from pathlib import Path
-
-
-def load_config(config_path: str) -> "KernelBenchConfig":
-    """Load config object from a Python file."""
-    from kernelbench.base_config import KernelBenchConfig  # noqa: F811
-
-    path = Path(config_path)
-    if not path.exists():
-        raise FileNotFoundError(f"Config not found: {config_path}")
-
-    spec = importlib.util.spec_from_file_location("config_module", path)
-    if spec is None or spec.loader is None:
-        raise ImportError(f"Could not load config from {path}")
-
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-
-    if not hasattr(module, "config"):
-        raise AttributeError(f"Config file {path} must define a 'config' object")
-
-    return module.config
-
-
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Run KernelBench evaluation")
-    parser.add_argument("--config", required=True, help="Path to config file")
-    args = parser.parse_args()
-
-    config = load_config(args.config)
-
-    # Use appropriate runner based on backend
-    if config.dataset.backend == "hip":
-        from kernelbench.base_config import run_hip_eval
-
-        run_hip_eval(config)
-    else:
-        from kernelbench.configs.base import run
-
-        run(config)
-
+[REDACTED: internal repository file]
 ```
 
 ### Assistant (Turn 10)
 **Tool Call: `bash`**
 ```json
 {
-  "command": "head -n 260 /root/Wafer/research/evals/kernelbench/kernelbench/base_config.py"
+  "command": "head -n 260 <redacted>"
 }
 ```
 
 ### Tool Result
 ```
-"""KernelBench evaluation base config.
-
-Two modes:
-1. Single-turn baseline: Model generates kernel directly from prompt
-2. Agentic with docs: Model can use ask-docs tool to query GPU documentation
-
-Following ~/research/rollouts/examples/eval/gsm8k/base_config.py pattern.
-"""
-
-from __future__ import annotations
-
-# Load .env FIRST before any other imports that might read env vars
-# This must be at module level so it runs when base_config is imported
-from pathlib import Path
-
-from dotenv import load_dotenv
-
-# Find wafer root by looking for .env file, starting from this file's location
-_this_file = Path(__file__).resolve()
-_wafer_root = (
-    _this_file.parent.parent.parent.parent.parent
-)  # kernelbench -> evals -> research -> wafer
-if (_wafer_root / ".env").exists():
-    load_dotenv(_wafer_root / ".env", override=True)
-else:
-    # Fallback to current directory
-    load_dotenv(override=True)
-
-import json
-import logging
-import os
-import resource
-import sys
-import time
-from collections.abc import Awaitable, Callable
-from dataclasses import asdict, dataclass, field, replace
-from datetime import datetime
-from pathlib import Path
-from types import ModuleType
-from typing import TYPE_CHECKING, Any
-
-import trio
-import trio_asyncio
-
-if TYPE_CHECKING:
-    from kernelbench.gpu_provider import BaseGPUProvider, GPUInstance
-
-
-def setup_for_high_concurrency(fd_limit: int = 4096) -> int:
-    """Increase file descriptor limit for high concurrency evals.
-
-    Call once at startup before running e
-
-... (truncated, 8497 chars total)
+[REDACTED: internal repository file]
 ```
 
 ### Assistant (Turn 11)

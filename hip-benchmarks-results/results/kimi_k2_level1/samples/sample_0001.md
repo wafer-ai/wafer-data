@@ -135,7 +135,7 @@ torch::Tensor elementwise_add_hip(torch::Tensor a, torch::Tensor b) {
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/optimized_matmul.py' is outside '/root/Wafer/research/evals/ian/kernels/kimi_k2_level1/sample_0001'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/optimized_matmul.py' is outside '/workspace/kernels/kimi_k2_level1/sample_0001'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)
@@ -148,7 +148,7 @@ Cannot access path outside working directory. Path '/root/optimized_matmul.py' i
 
 ### Tool Result
 ```
-/root/Wafer/research/evals/ian/kernels/kimi_k2_level1/sample_0001
+/workspace/kernels/kimi_k2_level1/sample_0001
 total 8
 drwxr-xr-x  2 root root 4096 Jan 22 16:23 .
 drwxr-xr-x 17 root root 4096 Jan 22 16:23 ..

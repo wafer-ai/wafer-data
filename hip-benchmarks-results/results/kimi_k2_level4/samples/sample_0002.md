@@ -133,7 +133,7 @@ I'll optimize the Grouped Query Attention implementation with a fused HIP kernel
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/gqa_optimized.py' is outside '/root/Wafer/research/evals/ian/kernels/kimi_k2_level4/sample_0002'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/gqa_optimized.py' is outside '/workspace/kernels/kimi_k2_level4/sample_0002'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)

@@ -257,7 +257,7 @@ def get_init_inputs():
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/rms_norm_optimized.py' is outside '/root/Wafer/research/evals/ian/kernels/kimi_k2_level1/sample_0008'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/rms_norm_optimized.py' is outside '/workspace/kernels/kimi_k2_level1/sample_0008'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)

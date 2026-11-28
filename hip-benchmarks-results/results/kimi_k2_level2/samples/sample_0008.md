@@ -27,7 +27,7 @@ class Model(nn.Module):
 **reasoning:**
 Parse error: [Tool Call: bash]
 {
-  "command": "wafer evaluate kernelbench --target local-mi300x --implementation /root/Wafer/research/evals/ian/kernels/kimi_k2_level2/sample_0008/optimized_kernel_v3.py --reference
+  "command": "wafer evaluate kernelbench --target local-mi300x --implementation /workspace/kernels/kimi_k2_level2/sample_0008/optimized_kernel_v3.py --reference
 
 ## Conversation
 
@@ -136,7 +136,7 @@ I'll optimize this architecture by fusing the linear transformation with dropout
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/Wafer/research/KernelBench/optimized_kernel.py' is outside '/root/Wafer/research/evals/ian/kernels/kimi_k2_level2/sample_0008'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/Wafer/research/KernelBench/optimized_kernel.py' is outside '/workspace/kernels/kimi_k2_level2/sample_0008'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)
@@ -159,7 +159,7 @@ Now let me test the optimized kernel:
 **Tool Call: `bash`**
 ```json
 {
-  "command": "wafer evaluate kernelbench --target local-mi300x --implementation /root/Wafer/research/evals/ian/kernels/kimi_k2_level2/sample_0008/optimized_kernel.py --reference /root/Wafer/research/KernelBench/KernelBench/level2/66_Matmul_Dropout_Softmax.py --benchmark --defensive",
+  "command": "wafer evaluate kernelbench --target local-mi300x --implementation /workspace/kernels/kimi_k2_level2/sample_0008/optimized_kernel.py --reference /root/Wafer/research/KernelBench/KernelBench/level2/66_Matmul_Dropout_Softmax.py --benchmark --defensive",
   "timeout": 300
 }
 ```
@@ -202,7 +202,7 @@ Successfully wrote 7514 bytes to ./optimized_kernel.py
 **Tool Call: `bash`**
 ```json
 {
-  "command": "wafer evaluate kernelbench --target local-mi300x --implementation /root/Wafer/research/evals/ian/kernels/kimi_k2_level2/sample_0008/optimized_kernel.py --reference /root/Wafer/research/KernelBench/KernelBench/level2/66_Matmul_Dropout_Softmax.py --benchmark --defensive",
+  "command": "wafer evaluate kernelbench --target local-mi300x --implementation /workspace/kernels/kimi_k2_level2/sample_0008/optimized_kernel.py --reference /root/Wafer/research/KernelBench/KernelBench/level2/66_Matmul_Dropout_Softmax.py --benchmark --defensive",
   "timeout": 300
 }
 ```
@@ -244,7 +244,7 @@ Successfully wrote 7823 bytes to ./optimized_kernel.py
 **Tool Call: `bash`**
 ```json
 {
-  "command": "wafer evaluate kernelbench --target local-mi300x --implementation /root/Wafer/research/evals/ian/kernels/kimi_k2_level2/sample_0008/optimized_kernel.py --reference /root/Wafer/research/KernelBench/KernelBench/level2/66_Matmul_Dropout_Softmax.py --benchmark --defensive",
+  "command": "wafer evaluate kernelbench --target local-mi300x --implementation /workspace/kernels/kimi_k2_level2/sample_0008/optimized_kernel.py --reference /root/Wafer/research/KernelBench/KernelBench/level2/66_Matmul_Dropout_Softmax.py --benchmark --defensive",
   "timeout": 300
 }
 ```
@@ -284,7 +284,7 @@ Successfully wrote 7807 bytes to ./optimized_kernel.py
 **Tool Call: `bash`**
 ```json
 {
-  "command": "wafer evaluate kernelbench --target local-mi300x --implementation /root/Wafer/research/evals/ian/kernels/kimi_k2_level2/sample_0008/optimized_kernel.py --reference /root/Wafer/research/KernelBench/KernelBench/level2/66_Matmul_Dropout_Softmax.py --benchmark --defensive",
+  "command": "wafer evaluate kernelbench --target local-mi300x --implementation /workspace/kernels/kimi_k2_level2/sample_0008/optimized_kernel.py --reference /root/Wafer/research/KernelBench/KernelBench/level2/66_Matmul_Dropout_Softmax.py --benchmark --defensive",
   "timeout": 300
 }
 ```
@@ -334,7 +334,7 @@ Successfully wrote 4949 bytes to ./optimized_kernel_v2.py
 **Tool Call: `bash`**
 ```json
 {
-  "command": "wafer evaluate kernelbench --target local-mi300x --implementation /root/Wafer/research/evals/ian/kernels/kimi_k2_level2/sample_0008/optimized_kernel_v2.py --reference /root/Wafer/research/KernelBench/KernelBench/level2/66_Matmul_Dropout_Softmax.py --benchmark --defensive",
+  "command": "wafer evaluate kernelbench --target local-mi300x --implementation /workspace/kernels/kimi_k2_level2/sample_0008/optimized_kernel_v2.py --reference /root/Wafer/research/KernelBench/KernelBench/level2/66_Matmul_Dropout_Softmax.py --benchmark --defensive",
   "timeout": 300
 }
 ```

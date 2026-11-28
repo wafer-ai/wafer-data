@@ -249,9 +249,7 @@ class MoEGate(nn.Module):
 
 ### Tool Result
 ```
-/root/Wafer/.claude/context/kernelbench-docker-requirement.json
-/root/Wafer/internal-docs/designs/Wafer-3XX/Wafer-392.robust-kernelbench.md
-
+[REDACTED: internal repository file listing]
 ```
 
 ### Assistant (Turn 5)

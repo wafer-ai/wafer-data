@@ -305,7 +305,7 @@ hipcc -MMD -MF main_hip.o.d -DTORCH_EXTENSION_NAME=xent_rocm_ext -DTORCH_API_INC
 
 ### Tool Result
 ```
-/root/Wafer/research/evals/ian/kernels/gpt_5.2_codex_min_level1/sample_0010/optimized_maxpool2d_rocm.py
+/workspace/kernels/gpt_5.2_codex_min_level1/sample_0010/optimized_maxpool2d_rocm.py
 <module 'maxpool2d_ext_rocm' from '/root/.cache/torch_extensions/py312_cpu/maxpool2d_ext_rocm/maxpool2d_ext_rocm.so'>
 
 Successfully preprocessed all matching files.

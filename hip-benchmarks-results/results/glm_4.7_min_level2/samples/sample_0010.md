@@ -147,7 +147,7 @@ Let me write the optimized imple
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/Wafer/research/KernelBench/KernelBench/level2/82_optimized.py' is outside '/root/Wafer/research/evals/ian/kernels/glm_4.7_min_level2/sample_0010'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/Wafer/research/KernelBench/KernelBench/level2/82_optimized.py' is outside '/workspace/kernels/glm_4.7_min_level2/sample_0010'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)

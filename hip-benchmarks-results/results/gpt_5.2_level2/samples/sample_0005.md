@@ -188,8 +188,7 @@ def get_init_inputs():
 
 ### Tool Result
 ```
-/root/Wafer/.claude/context/kernelbench-docker-requirement.json
-
+[REDACTED: internal repository file listing]
 ```
 
 ### Assistant (Turn 4)

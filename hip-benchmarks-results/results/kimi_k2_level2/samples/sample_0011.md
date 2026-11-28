@@ -390,7 +390,7 @@ class ModelNew(nn.Module):
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/optimized_kernel.py' is outside '/root/Wafer/research/evals/ian/kernels/kimi_k2_level2/sample_0011'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/optimized_kernel.py' is outside '/workspace/kernels/kimi_k2_level2/sample_0011'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)

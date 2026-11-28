@@ -144,7 +144,7 @@ Let me create an optimized H
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/Wafer/research/KernelBench/KernelBench/level4/int4_quantized_gemm_optimized.py' is outside '/root/Wafer/research/evals/ian/kernels/glm_4.7_min_level4/sample_0005'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/Wafer/research/KernelBench/KernelBench/level4/int4_quantized_gemm_optimized.py' is outside '/workspace/kernels/glm_4.7_min_level4/sample_0005'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)

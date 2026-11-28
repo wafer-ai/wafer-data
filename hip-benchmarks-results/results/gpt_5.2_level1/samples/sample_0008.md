@@ -208,7 +208,7 @@ def get_init_inputs():
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/rmsnorm_hip_impl.py' is outside '/root/Wafer/research/evals/ian/kernels/gpt_5.2_codex_level1/sample_0008'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/rmsnorm_hip_impl.py' is outside '/workspace/kernels/gpt_5.2_codex_level1/sample_0008'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 4)
@@ -221,7 +221,7 @@ Cannot access path outside working directory. Path '/root/rmsnorm_hip_impl.py' i
 
 ### Tool Result
 ```
-/root/Wafer/research/evals/ian/kernels/gpt_5.2_codex_level1/sample_0008
+/workspace/kernels/gpt_5.2_codex_level1/sample_0008
 
 ```
 

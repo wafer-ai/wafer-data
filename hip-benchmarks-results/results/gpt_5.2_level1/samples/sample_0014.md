@@ -204,7 +204,7 @@ def get_init_inputs():
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/cross_entropy_optimized.py' is outside '/root/Wafer/research/evals/ian/kernels/gpt_5.2_codex_level1/sample_0014'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/cross_entropy_optimized.py' is outside '/workspace/kernels/gpt_5.2_codex_level1/sample_0014'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 5)
@@ -217,7 +217,7 @@ Cannot access path outside working directory. Path '/root/cross_entropy_optimize
 
 ### Tool Result
 ```
-/root/Wafer/research/evals/ian/kernels/gpt_5.2_codex_level1/sample_0014
+/workspace/kernels/gpt_5.2_codex_level1/sample_0014
 
 ```
 
