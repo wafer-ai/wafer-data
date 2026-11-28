@@ -136,7 +136,7 @@ I'll optimize the model by fusing operators and creating custom HIP kernels for 
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/optimized_model.py' is outside '/root/Wafer/research/evals/ian/kernels/kimi_k2_level2/sample_0014'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/optimized_model.py' is outside '/workspace/kernels/kimi_k2_level2/sample_0014'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)

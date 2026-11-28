@@ -137,7 +137,7 @@ I'll help you optimize this matrix multiplication kernel for AMD MI300X. Let me 
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/matmul_optimized.py' is outside '/root/Wafer/research/evals/ian/kernels/kimi_k2_level1/sample_0004'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/matmul_optimized.py' is outside '/workspace/kernels/kimi_k2_level1/sample_0004'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)

@@ -281,7 +281,7 @@ private:
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/matmul_hip_opt.py' is outside '/root/Wafer/research/evals/ian/kernels/gpt_5.2_codex_level1/sample_0000'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/matmul_hip_opt.py' is outside '/workspace/kernels/gpt_5.2_codex_level1/sample_0000'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 7)
@@ -294,7 +294,7 @@ Cannot access path outside working directory. Path '/root/matmul_hip_opt.py' is 
 
 ### Tool Result
 ```
-/root/Wafer/research/evals/ian/kernels/gpt_5.2_codex_level1/sample_0000
+/workspace/kernels/gpt_5.2_codex_level1/sample_0000
 
 ```
 

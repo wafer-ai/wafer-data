@@ -168,7 +168,7 @@ Error: Command exited with code 1
 
 ### Tool Result
 ```
-/root/Wafer/research/evals/ian/kernels/glm_4.7_level1/sample_0011
+/workspace/kernels/glm_4.7_level1/sample_0011
 
 ```
 

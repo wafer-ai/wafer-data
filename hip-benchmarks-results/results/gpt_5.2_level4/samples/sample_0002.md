@@ -134,7 +134,7 @@ torch::Tensor elementwise_add_hip(torch::Tensor a, torch::Tensor b) {
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/gqa_optimized.py' is outside '/root/Wafer/research/evals/ian/kernels/gpt_5.2_codex_level4/sample_0002'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/gqa_optimized.py' is outside '/workspace/kernels/gpt_5.2_codex_level4/sample_0002'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)

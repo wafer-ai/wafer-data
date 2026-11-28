@@ -138,7 +138,7 @@ Let me create an optimized implementation with fuse
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/mla_optimized.py' is outside '/root/Wafer/research/evals/ian/kernels/glm_4.7_min_level4/sample_0000'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/mla_optimized.py' is outside '/workspace/kernels/glm_4.7_min_level4/sample_0000'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)

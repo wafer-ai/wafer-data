@@ -143,7 +143,7 @@ Let me create and test the optimiz
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/optimized_model.py' is outside '/root/Wafer/research/evals/ian/kernels/glm_4.7_min_level2/sample_0009'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/optimized_model.py' is outside '/workspace/kernels/glm_4.7_min_level2/sample_0009'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)

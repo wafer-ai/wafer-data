@@ -245,7 +245,7 @@ Successfully wrote 5949 bytes to test_ref.py
 ### Tool Result
 ```
 Traceback (most recent call last):
-  File "/root/Wafer/research/evals/ian/kernels/gemini_3_flash_level4/sample_0000/test_ref.py", line 120, in <module>
+  File "/workspace/kernels/gemini_3_flash_level4/sample_0000/test_ref.py", line 120, in <module>
     out = model(inputs)
           ^^^^^^^^^^^^^
   File "/root/Wafer/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
@@ -254,10 +254,10 @@ Traceback (most recent call last):
   File "/root/Wafer/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
     return forward_call(*args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/Wafer/research/evals/ian/kernels/gemini_3_flash_level4/sample_0000/test_ref.py", line 90, in forward
+  File "/workspace/kernels/gemini_3_flash_level4/sample_0000/test_ref.py", line 90, in forward
     q_pe, k_pe = apply_rotary_pos_emb(q_pe, k_pe, cos, sin)
                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/Wafer/research/evals/ian/kernels/gemini_3_flash_level4/sample_0000/test_ref.py", line 28, in apply_rotary_pos_emb
+  File "/workspace/kernels/gemini_3_flash_level4/sample_0000/test_ref.py", line 28, in apply_rotary_pos_emb
     q_embed = (q * cos) + (rotate_half(q) * sin)
                ~~^~~~~
 RuntimeError: The size of tensor a (16) must match the size of tensor b (2048) at non-singleton dimension 1

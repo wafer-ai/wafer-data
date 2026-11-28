@@ -133,7 +133,7 @@ I'll optimize this architecture by fusing the Conv3d and Softmax operations into
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/conv3d_softmax_fused.py' is outside '/root/Wafer/research/evals/ian/kernels/kimi_k2_level2/sample_0000'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/conv3d_softmax_fused.py' is outside '/workspace/kernels/kimi_k2_level2/sample_0000'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)

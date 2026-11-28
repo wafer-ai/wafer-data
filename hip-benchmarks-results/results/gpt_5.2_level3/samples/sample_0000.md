@@ -214,7 +214,7 @@ def get_init_inputs():
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/vision_attention_opt.py' is outside '/root/Wafer/research/evals/ian/kernels/gpt_5.2_codex_level3/sample_0000'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/vision_attention_opt.py' is outside '/workspace/kernels/gpt_5.2_codex_level3/sample_0000'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 5)

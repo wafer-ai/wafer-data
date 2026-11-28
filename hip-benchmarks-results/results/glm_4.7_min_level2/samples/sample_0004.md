@@ -183,7 +183,7 @@ Now I'llNow I'll create an optimized kernel that fuses the elementwise operation
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/optmized_model.py' is outside '/root/Wafer/research/evals/ian/kernels/glm_4.7_min_level2/sample_0004'. Use relative paths instead.
+Cannot access path outside working directory. Path '/optmized_model.py' is outside '/workspace/kernels/glm_4.7_min_level2/sample_0004'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 3)

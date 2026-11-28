@@ -232,7 +232,7 @@ has _scaled_mm True
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/optimized_fp8_matmul.py' is outside '/root/Wafer/research/evals/ian/kernels/gpt_5.2_codex_level4/sample_0003'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/optimized_fp8_matmul.py' is outside '/workspace/kernels/gpt_5.2_codex_level4/sample_0003'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 6)
@@ -245,7 +245,7 @@ Cannot access path outside working directory. Path '/root/optimized_fp8_matmul.p
 
 ### Tool Result
 ```
-/root/Wafer/research/evals/ian/kernels/gpt_5.2_codex_level4/sample_0003
+/workspace/kernels/gpt_5.2_codex_level4/sample_0003
 
 ```
 

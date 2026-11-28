@@ -131,7 +131,7 @@ torch::Tensor elementwise_add_hip(torch::Tensor a, torch::Tensor b) {
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/optimized_deltanet.py' is outside '/root/Wafer/research/evals/ian/kernels/kimi_k2_level4/sample_0006'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/optimized_deltanet.py' is outside '/workspace/kernels/kimi_k2_level4/sample_0006'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 2)

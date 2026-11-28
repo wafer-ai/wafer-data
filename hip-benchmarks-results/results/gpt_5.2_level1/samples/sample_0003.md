@@ -229,7 +229,7 @@ def get_init_inputs():
 
 ### Tool Result
 ```
-Cannot access path outside working directory. Path '/root/matvec_hip_opt.py' is outside '/root/Wafer/research/evals/ian/kernels/gpt_5.2_codex_level1/sample_0003'. Use relative paths instead.
+Cannot access path outside working directory. Path '/root/matvec_hip_opt.py' is outside '/workspace/kernels/gpt_5.2_codex_level1/sample_0003'. Use relative paths instead.
 ```
 
 ### Assistant (Turn 5)

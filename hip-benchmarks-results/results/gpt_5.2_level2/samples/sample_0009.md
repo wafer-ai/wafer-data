@@ -187,9 +187,7 @@ def get_init_inputs():
 
 ### Tool Result
 ```
-/root/Wafer/.claude/context/kernelbench-docker-requirement.json
-/root/Wafer/internal-docs/designs/Wafer-3XX/Wafer-392.robust-kernelbench.md
-
+[REDACTED: internal repository file listing]
 ```
 
 ### Assistant (Turn 4)
@@ -210,53 +208,13 @@ This environment only permits commands starting with: 'wafer evaluate', 'python'
 **Tool Call: `bash`**
 ```json
 {
-  "command": "head -n 200 /root/Wafer/internal-docs/designs/Wafer-3XX/Wafer-392.robust-kernelbench.md"
+  "command": "head -n 200 <redacted>"
 }
 ```
 
 ### Tool Result
 ```
-# Robust KernelBench Evaluation
-
-**DRI:** Chiraag
-**Status:** Ready for Implementation
-
-## Summary
-
-Add three filters to the KernelBench evaluation pipeline:
-
-1. **Task filtering** - Remove gameable tasks before eval
-2. **Multi-init testing** - Test with different weight initializations (not just input seeds)
-3. **Additional output checks** - More timing methods + output variance validation
-
-## Changes
-
-### 1. Task Filtering (pre-eval)
-
-Port from robust-kbench. Filter out tasks where:
-- Output is always near zero (trivial to fake)
-- Output doesn't vary with different inputs
-- Output doesn't vary with different weight inits
-
-**Where:** New script `scripts/filter_tasks.py` that outputs a curated task list. Optionally wire into `DatasetConfig.task_filter_path`.
-
-### 2. Multi-Init Testing (during eval)
-
-Currently: `num_correct_trials=5` runs same model with different input seeds.
-
-Add: `num_init_seeds=3` to re-instantiate model with different weight initializations.
-
-**Where:** `eval_kernel_against_ref_streaming()` in `KernelBench/src/eval.py`. Loop over init seeds, re-call `Model(*init_inputs)` with different `set_seed()`.
-
-### 3. Additional Output Checks (during eval)
-
-**Timing methods:** Add `torch.utils.benchmark` and `triton.testing.do_bench` alongside current CUDA events. Report all three.
-
-**Output variance:** Check that outputs vary appropriately across runs (not constant/near-zero).
-
-**Where:** Extend `defense.py` with new checks. Add to `time_execution_with_defenses()`.
-
-... (truncated, 1948 chars total)
+[REDACTED: internal design document]
 ```
 
 ### Assistant (Turn 6)
