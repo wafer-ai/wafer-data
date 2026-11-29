@@ -243,7 +243,7 @@ class MoEGate(nn.Module):
 **Tool Call: `bash`**
 ```json
 {
-  "command": "find /root/Wafer -maxdepth 4 -type f -name '*kernelbench*' | head"
+  "command": "find <redacted> -maxdepth 4 -type f -name '*kernelbench*' | head"
 }
 ```
 

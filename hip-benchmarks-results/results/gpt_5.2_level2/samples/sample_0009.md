@@ -181,7 +181,7 @@ def get_init_inputs():
 **Tool Call: `bash`**
 ```json
 {
-  "command": "find /root/Wafer -maxdepth 4 -type f -name '*kernelbench*' | head"
+  "command": "find <redacted> -maxdepth 4 -type f -name '*kernelbench*' | head"
 }
 ```
 
@@ -194,7 +194,7 @@ def get_init_inputs():
 **Tool Call: `bash`**
 ```json
 {
-  "command": "find /root/Wafer -maxdepth 5 -type f -name '*.py' | grep -i kernelbench | head"
+  "command": "find <redacted> -maxdepth 5 -type f -name '*.py' | grep -i kernelbench | head"
 }
 ```
 

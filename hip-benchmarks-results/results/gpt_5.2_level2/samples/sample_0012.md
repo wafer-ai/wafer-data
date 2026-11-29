@@ -248,7 +248,7 @@ Speedup: 0.98x
 **Tool Call: `bash`**
 ```json
 {
-  "command": "find /root/Wafer/research -maxdepth 3 -name '*.py' | head"
+  "command": "find <redacted> -maxdepth 3 -name '*.py' | head"
 }
 ```
 
