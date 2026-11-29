@@ -324,12 +324,7 @@ find: ‘/opt/rocm-7.1.1/include’: No such file or directory
 
 ### Tool Result
 ```
-amdgpu
-containerd
-digitalocean
-rocm
-rocm-7.0.0
-
+[REDACTED: host directory listing]
 ```
 
 ## Expected Answer

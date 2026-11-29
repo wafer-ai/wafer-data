@@ -184,7 +184,7 @@ def get_init_inputs():
 **Tool Call: `bash`**
 ```json
 {
-  "command": "find /root/Wafer -maxdepth 3 -type f -name '*.py' | head"
+  "command": "find <redacted> -maxdepth 3 -type f -name '*.py' | head"
 }
 ```
 

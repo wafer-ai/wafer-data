@@ -185,37 +185,7 @@ Error: Command exited with code 1
 
 ### Tool Result
 ```
-total 148
-drwx------ 18 root root  4096 Jan 21 22:23 .
-drwxr-xr-x 23 root root  4096 Jan 21 11:04 ..
-drwxr-xr-x  3 root root  4096 Jan 20 20:30 .aiter
--rw-------  1 root root 22748 Jan 22 04:07 .bash_history
--rw-r--r--  1 root root  3329 Jan 20 19:12 .bashrc
-drwx------ 11 root root  4096 Jan 21 06:56 .cache
-drwx------ 14 root root  4096 Jan 21 19:20 .claude
--rw-------  1 root root  5069 Jan 21 19:20 .claude.json
--rw-------  1 root root  5068 Jan 21 19:20 .claude.json.backup
--rw-r--r--  1 root root     0 Jan 21 11:04 .cloud-locale-test.skip
-drwxr-xr-x  8 root root  4096 Jan 21 22:32 .config
--rw-r--r--  1 root root   161 Sep 30 14:34 .digitalocean_data
--rw-r--r--  1 root root    66 Jan 20 19:03 .digitalocean_passwords
-drwx------  3 root root  4096 Sep 30 14:33 .docker
-drwxr-xr-x  3 root root  4096 Jan 20 19:08 .dotnet
--rw-------  1 root root    71 Jan 21 21:02 .git-credentials
--rw-r--r--  1 root root    73 Jan 20 20:27 .gitconfig
--rw-------  1 root root    20 Jan 21 19:59 .lesshst
-drwxr-xr-x  5 root root  4096 Jan 21 06:26 .local
-drwxr-xr-x  4 root root  4096 Jan 20 19:10 .npm
-drwxr-xr-x  8 root root  4096 Jan 20 19:12 .nvm
--rw-r--r--  1 root root   187 Jan 20 19:11 .profile
-drwxr-xr-x  2 root root  4096 Jan 21 06:23 .rollouts
-drwx------  2 root root  4096 Jan 21 06:30 .ssh
-drwxr-xr-x  3 root root  4096 Jan 20 20:31 .triton
-drwxr-x---  5 root root  4096 Jan 22 04:05 .vscode-server
-drwxr-xr-x  5 root root  4096 Jan 21 06:34 .wafer
--rw-r--r--  1 root root   238 Jan 22 05:23 .wget
-
-... (truncated, 1663 chars total)
+[REDACTED: host directory listing]
 ```
 
 ### Assistant (Turn 5)
